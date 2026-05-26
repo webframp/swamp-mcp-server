@@ -4,10 +4,8 @@
   "exports": "./src/main.ts",
   "tasks": {
     "start": "deno run --allow-run=swamp --allow-read --allow-env src/main.ts",
-    "dev": "deno run --watch --allow-run=swamp --allow-read --allow-env src/main.ts"
-  },
-  "imports": {
-    "@modelcontextprotocol/sdk/": "npm:@modelcontextprotocol/server@1.12.1/",
-    "zod": "npm:zod@3.24.4"
+    "dev": "deno run --watch --allow-run=swamp --allow-read --allow-env src/main.ts",
+    "check": "deno check src/main.ts",
+    "test": "deno test --allow-run --allow-read --allow-env"
   }
 }
