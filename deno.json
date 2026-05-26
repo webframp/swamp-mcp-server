@@ -2,6 +2,9 @@
   "name": "@webframp/swamp-mcp-server",
   "version": "0.1.0",
   "exports": "./src/main.ts",
+  "publish": {
+    "include": ["src/", "deno.json", "README.md", "LICENSE"]
+  },
   "tasks": {
     "start": "deno run --allow-run=swamp --allow-read --allow-env src/main.ts",
     "dev": "deno run --watch --allow-run=swamp --allow-read --allow-env src/main.ts",
