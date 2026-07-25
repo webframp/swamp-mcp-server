@@ -1,5 +1,7 @@
 # swamp-mcp-server
 
+**2025-7-25: Repo Archived. If you're using MCP with swamp, ask yourself why you need it still**
+
 An MCP (Model Context Protocol) server that exposes [swamp](https://github.com/systeminit/swamp) operations as structured tool calls. Enables AI agents and editors to interact with swamp repositories without constructing CLI commands.
 
 ## Requirements
